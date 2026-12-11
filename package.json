@@ -14,8 +14,8 @@
     "body-parser": "^2.4.0",
     "cors": "^2.8.5",
     "express": "^5.2.1",
-    "mongodb": "^3.7.4",
-    "mongoose": "^8.24.1",
+    "mongodb": "^7.10.0",
+    "mongoose": "^9.13.4",
     "pug": "^3.0.3"
   }
 }
